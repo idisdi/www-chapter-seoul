@@ -9,6 +9,74 @@ tags: Seoul
 
 ---
 
+## 2026 OWASP KOREA DAY
+  - 날짜: 2026년 11월 28일(토) 10:00–18:00
+  - 장소: 스페이스쉐어 삼성역센터 B1층 (서울 강남구 영동대로96길 20 대화빌딩)
+  - 공식 사이트: [https://www.owaspkr.org/2026/](https://www.owaspkr.org/2026/){: target="_blank"}
+  - 메인 세션
+    - 오프닝: OWASP Korea Day 오프닝
+      - 발표자 : 김동현 (OWASP Seoul Chapter 리더)
+      - 발표자료 : [OWASP Korea Day 오프닝](https://www.owaspkr.org/2026/archive/opening.pdf){: target="_blank"}
+    - 주제#1: Enterprise AI Agent Security 101
+      - 발표자 : 변준우
+      - 발표자료 : [Enterprise AI Agent Security 101](https://www.owaspkr.org/2026/archive/enterprise-ai-agent-security.pdf){: target="_blank"}
+    - 주제#2: 안전한 Agentic AI 구성 및 사용을 위한 인증 및 권한 관리
+      - 발표자 : 신은수
+      - 발표자료 : [안전한 Agentic AI 구성 및 사용을 위한 인증 및 권한 관리](https://www.owaspkr.org/2026/archive/agentic-identity.pdf){: target="_blank"}
+    - 주제#3: AI 가드레일 구축 정말 단순할까? 도메인 특화(법률) AI 가드레일 개발 사례
+      - 발표자 : 정민성
+      - 발표자료 : [AI 가드레일 구축 정말 단순할까? 도메인 특화(법률) AI 가드레일 개발 사례](https://www.owaspkr.org/2026/archive/ai-guardrails.pdf){: target="_blank"}
+    - 주제#4: Earning Zero-Days with LLM: Months of Bug Hunting on Real Targets
+      - 발표자 : 주진호
+      - 발표자료 : [Earning Zero-Days with LLM: Months of Bug Hunting on Real Targets](https://www.owaspkr.org/2026/archive/earning-zero-days.pdf){: target="_blank"}
+    - 주제#5: 벡터만 남기면 안전할까? 임베딩 복원과 보호의 실전 점검
+      - 발표자 : 이가람
+      - 발표자료 : [벡터만 남기면 안전할까? 임베딩 복원과 보호의 실전 점검](https://www.owaspkr.org/2026/archive/embedding-protection.pdf){: target="_blank"}
+    - 주제#6: 요청·응답이 정상인데 공격입니다: 이제 옐로우팀이 달릴 차례
+      - 발표자 : 유정각
+      - 발표자료 : [요청·응답이 정상인데 공격입니다: 이제 옐로우팀이 달릴 차례](https://www.owaspkr.org/2026/archive/yellow-team.pdf){: target="_blank"}
+    - 주제#7: 우당탕탕 금융 이직기: '안 됩니다'만 외치던 조사관, 금융권 상륙기
+      - 발표자 : 장웅태
+      - 발표자료 : [우당탕탕 금융 이직기: '안 됩니다'만 외치던 조사관, 금융권 상륙기](https://www.owaspkr.org/2026/archive/moving-into-finance.pdf){: target="_blank"}
+    - 주제#8: CISO는 어떤 사람이 해야 할까?
+      - 발표자 : 김동현 (전 우아한형제들 CISO/CPO)
+      - 발표자료 : [CISO는 어떤 사람이 해야 할까?](https://www.owaspkr.org/2026/archive/who-should-be-a-ciso.pdf){: target="_blank"}
+  - 커뮤니티 세션
+    - 주제#1: KUCIS 소개, 2026 활동 내용
+      - 발표자 : 곽인정, 박우현 (KUCIS)
+    - 주제#2: 게이트웨이 ECU 구현 및 IDS 제작 : 우당탕탕 차량 뉴비 분투기
+      - 발표자 : 김정현 (KUCIS)
+      - 발표자료 : [게이트웨이 ECU 구현 및 IDS 제작 : 우당탕탕 차량 뉴비 분투기](https://www.owaspkr.org/2026/archive/kucis-ecu-gateway-ids.pdf){: target="_blank"}
+    - 주제#3: 가용성을 위한 AI 방화벽 아키텍처 설계
+      - 발표자 : 서영석 (KUCIS)
+      - 발표자료 : [가용성을 위한 AI 방화벽 아키텍처 설계](https://www.owaspkr.org/2026/archive/kucis-ai-firewall-architecture.pdf){: target="_blank"}
+    - 주제#4: 소프트 스킬의 중요성
+      - 발표자 : 김예준 (Team N1TRO)
+    - 주제#5: 니트로 팀 소개 및 팀원 모집
+      - 발표자 : 유성모 (Team N1TRO)
+    - 주제#6: 익스플로잇 모의고사
+      - 발표자 : 연동현 (hackyboiz)
+    - 주제#7: 비버효과
+      - 발표자 : 권현준, 홍리나 (BEAVER DAM)
+      - 발표자료 : [비버효과](https://www.owaspkr.org/2026/archive/beaver-dam-the-beaver-effect.pdf){: target="_blank"}
+    - 주제#8: 지워진 사진, 남아 있는 얼굴: 삼성 갤러리의 온디바이스 AI 잔여물과 디지털 증거
+      - 발표자 : 박채민 (KUCIS)
+      - 발표자료 : [지워진 사진, 남아 있는 얼굴: 삼성 갤러리의 온디바이스 AI 잔여물과 디지털 증거](https://www.owaspkr.org/2026/archive/kucis-samsung-gallery-ai-forensics.pdf){: target="_blank"}
+    - 주제#9: Okta, TSIDP 기반 하이브리드 클라우드 IAM 인증 체계 설계
+      - 발표자 : 윤상원 (KUCIS)
+      - 발표자료 : [Okta, TSIDP 기반 하이브리드 클라우드 IAM 인증 체계 설계](https://www.owaspkr.org/2026/archive/kucis-hybrid-cloud-iam.pdf){: target="_blank"}
+  - 핸즈온 랩
+    - 핸즈온#1: CTF로 배우는 실전 웹 해킹
+      - 진행자 : 김영우, 장동근, 백송선
+    - 핸즈온#2: 다음 연결 고리는 당신, OWASP Noir로 시작하는 보안 오픈소스 첫 기여
+      - 진행자 : 이환
+  - 후원 기업: [AIM Intelligence](https://www.aim-intelligence.com/), [Pinta AI](https://pinta.sh/), [Provally](https://provally.io/), [XBOW](https://xbow.com/)
+  - 협력: [정보통신산업진흥원(NIPA)](https://www.nipa.kr/), [OpenUP](https://www.oss.kr/)
+  - 자원봉사자: 강민주, 김두원, 김서영, 김채은, 김태은, 김태환, 박진우, 박찬미, 서승기, 소호정, 윤서진, 이정대, 이현진, 정경훈, 정성진, 정재훈, 정지현, 정현교, 주세연, 최지수, 홍승아
+  - 운영진: 김동현, 홍성진, 강신우, 이현정
+
+
+
 ## OWASP Seoul Chapter 2026년 9월 세미나
   - 주제#1: "기술/개발하기 싫어서 정책 담당자 하는데요(할건데요)?"라는 말의 현실 [녹화본-Youtube](https://youtu.be/RtxhohPIdjQ?si=c7ybG4IbSebdRcgJ)
     - 발표자 : [공지훈](https://www.linkedin.com/in/mr-zero/)
